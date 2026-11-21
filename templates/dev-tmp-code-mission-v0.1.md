@@ -2,6 +2,9 @@
 description: "Mission — a long-running coding loop spec: goal, target repo, environment, verifier, success criteria, OrbRepo tracking, and a list of phases"
 orb:
   - "@v1/nuucognition/session/9f552ce0-0455-44ed-b8ec-d749c3ae9b2f#flint/nuu-orbh"
+  - "@v1/nuucognition/session/d1a30a4f-ff21-490b-b8b0-7e7d93daf93b#flint/nuu-flint"
+orbh-fleet:
+  - flint-cleanup-1122
 ---
 
 # Filename: Mesh/Types/Missions/(Mission) XXX [Mission Name].md
@@ -18,8 +21,8 @@ task: /* optional — wikilink to a (Task) this mission's goal is attached to; l
 phases: /* wikilinks to this mission's phase derivatives, in order — appended on demand as phases are created */
   - "[[(Mission) XXX Name . (Phase) 1 ...]]"
   - (continued)
-git-repos: /* the repo(s) this mission edits — codebase reference wikilinks (e.g. "[[rf-cb-flint]]") or plain names. Drives WIP commits in phases. */
-  - "[[rf-cb-example]]"
+git-repos: /* the repo(s) this mission edits — plain names of references or workspace repos (e.g. "flint"), as flint references --json lists them. Drives WIP commits in phases. */
+  - "example"
   - (continued)
 checkpointed: /* do not set — written by the OrbRepo checkpoint agent with checkpoint commit SHA(s) */
 pr: /* do not set — written by the OrbRepo close agent with the PR reference */
@@ -37,7 +40,7 @@ authors: /* from .flint/identity.json; omit if no identity set */
 
 # Target Repo
 
-[The codebase the loop operates on — matches `git-repos` above. Codebase reference wikilink or plain name/path.]
+[The codebase the loop operates on — matches `git-repos` above. The plain name of a reference or a workspace repo, and its path from `flint references --json`.]
 
 # Target Goal
 

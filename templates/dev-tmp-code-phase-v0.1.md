@@ -2,6 +2,9 @@
 description: "Phase — a chunk of a mission with its own short-term memory, state, and iteration journal; created on demand so a mission can adapt"
 orb:
   - "@v1/nuucognition/session/9f552ce0-0455-44ed-b8ec-d749c3ae9b2f#flint/nuu-orbh"
+  - "@v1/nuucognition/session/d1a30a4f-ff21-490b-b8b0-7e7d93daf93b#flint/nuu-flint"
+orbh-fleet:
+  - flint-cleanup-1122
 ---
 
 # Filename: Mesh/Types/Missions/(Mission) XXX [Mission Name] . (Phase) M [Phase Name].md
@@ -18,10 +21,10 @@ tags:
 status: [pending|active|blocked|done|abandoned]
 mission: "[[(Mission) XXX [Mission Name]]]" /* the parent mission */
 phase-number: [M] /* this phase's position within the mission */
-git-repos: /* inherited from the mission — the repo(s) this phase edits */
-  - "[[rf-cb-example]]"
+git-repos: /* inherited from the mission — the repo(s) this phase edits, as plain names */
+  - "example"
   - (continued)
-wip-commits: /* append SHA after each WIP commit made during this phase. Annotate with repo name if multiple: "a1b2c3d (rf-cb-flint)". */
+wip-commits: /* append SHA after each WIP commit made during this phase. Annotate with repo name if multiple: "a1b2c3d (flint)". */
 orb:
   - "[the output of flint address me]"
   - (continued)

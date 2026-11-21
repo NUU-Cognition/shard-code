@@ -1,5 +1,9 @@
 ---
 description: "Start a code-requirements notepad — code-aware recon, then a requirements-first brainstorm that converges on a task or mission"
+orb:
+  - "@v1/nuucognition/session/d1a30a4f-ff21-490b-b8b0-7e7d93daf93b#flint/nuu-flint"
+orbh-fleet:
+  - flint-cleanup-1122
 ---
 
 > [!important] THIS FILE IS AN INSTRUCTION. WHEN REFERENCED IT IS MEANT TO BE TAKEN AS AN ACTION.
@@ -13,7 +17,7 @@ Begin discussing **code requirements** in a Notepad. This is a code-specialised 
 # Input
 
 - Topic / feature idea for the code work
-- (Optional) Target repo (codebase reference or path)
+- (Optional) Target repo (the plain name of a reference or a workspace repo, or a path)
 - (Optional) Initial message or constraints
 
 # Actions
